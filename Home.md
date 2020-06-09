@@ -1,8 +1,8 @@
-Nombre del Proyecto
+# Nombre del Proyecto
 
-Resumen
+## Resumen
 dslfadngsdkgj
 
-Autores:
-sadfasd
-asfasdf
+## Autores
+* sadfasd
+* asfasdf
