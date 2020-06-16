@@ -10,3 +10,10 @@ Diseñar una App que permita que los usuarios reciban consejos sobre la alimenta
 * Obtener satisfactoriamente el producto para ser ejecutado y presentado ante el público con una previa verificación y evaluación de su funcionamiento.
 * Compilar información acerca de las temáticas para el desarrollo e instauración del producto.
 * Implementar una rutina de ejercicios que complemente a la alimentación sana, así llevando a los usuarios a tener una vida más saludable.
+
+***
+## Diagrama de espina de pescado
+
+
+***
+## Declaración de la situación problema 
