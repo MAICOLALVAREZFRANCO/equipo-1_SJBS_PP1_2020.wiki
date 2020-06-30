@@ -16,7 +16,7 @@ Diseñar una App que permita que los usuarios reciban consejos sobre la alimenta
 ***
 
 ## Diagrama de Espina de Pescado
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-06-16%20at%201.33.43%20PM.jpeg?raw=true)
+![](ae719792-4cac-499d-9bc7-23838b47917a.jpg)
 
 ***
 ## Declaración de la Situación Problema 
