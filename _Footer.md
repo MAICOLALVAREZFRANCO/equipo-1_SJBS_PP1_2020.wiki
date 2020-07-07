@@ -1,0 +1,1 @@
+(https://raw.githubusercontent.com/parzibyte/WaterPy/master/assets/tabla de vision del producto.jpeg)
