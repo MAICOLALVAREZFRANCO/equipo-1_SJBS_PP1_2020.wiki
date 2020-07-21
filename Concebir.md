@@ -30,6 +30,7 @@ En esta época actual y todo lo que influye vivir en ciudad hace que se reduzca 
 ***
 ## Visión del Producto 
 Es una aplicación para aquellas personas que buscan tener una vida más saludable implementando ciertas medidas de alimentación o recetas que ayuden a fomentar su buena nutrición preservando su figura, o ayudar a algunas personas a recuperar esta Por medio de unas series o  rutinas de ejercicios que ofrece nuestra App "Come Rico,Come Saludable" con el fin De que todos los usuarios puedan mejorar sus hábitos alimenticios y su salud.
+tabla de vision del producto.jpeg
 
 ***
 ## Validación con al menos 5 usuarios
