@@ -37,3 +37,4 @@ Es una aplicación para aquellas personas que buscan tener una vida más saludab
 ***
 ## Validación con al menos 5 usuarios
 
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/ded2ec4b-1a6d-4c3e-8839-67dc8fc8d0d2.jpg?raw=true)
