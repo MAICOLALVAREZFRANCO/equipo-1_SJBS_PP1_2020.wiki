@@ -16,7 +16,7 @@ Diseñar una App que permita que los usuarios reciban consejos sobre la alimenta
 ***
 
 ## Diagrama de Espina de Pescado
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp Image 2020-07-07 at 8.47.19 AM.jpeg)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-07%20at%208.47.19%20AM.jpeg?raw=true)
 
 ***
 ## Declaración de la Situación Problema 
@@ -32,7 +32,7 @@ En esta época actual y todo lo que influye vivir en ciudad hace que se reduzca 
 Es una aplicación para aquellas personas que buscan tener una vida más saludable implementando ciertas medidas de alimentación o recetas que ayuden a fomentar su buena nutrición preservando su figura, o ayudar a algunas personas a recuperar esta Por medio de unas series o  rutinas de ejercicios que ofrece nuestra App "Come Rico,Come Saludable" con el fin De que todos los usuarios puedan mejorar sus hábitos alimenticios y su salud.
 
 
-https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020.wiki.gittabla de vision del producto.jpeg
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/tabla%20de%20vision%20del%20producto.jpeg?raw=true)
 
 ***
 ## Validación con al menos 5 usuarios
