@@ -16,7 +16,7 @@ Diseñar una App que permita que los usuarios reciban consejos sobre la alimenta
 ***
 
 ## Diagrama de Espina de Pescado
-![](Diagrama.jpg)
+
 ***
 ## Declaración de la Situación Problema 
 En esta época actual y todo lo que influye vivir en ciudad hace que se reduzca nuestro tiempo a darnos una pausa para comer. Lo que hace que nuestra consistencia y hábitos alimenticios se vuelvan extremadamente irregulares y optamos por la comida express (Comida rápida) o simplemente dejamos de lado ciertas horas para comer. Además reducimos nuestra opción de alimentación dejando de consumir frutas y verduras. 
