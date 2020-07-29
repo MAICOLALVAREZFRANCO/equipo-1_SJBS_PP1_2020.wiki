@@ -19,8 +19,7 @@ Diseñar una App que permita que los usuarios reciban consejos sobre la alimenta
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Diagrama.jpg)
 ***
 ## Declaración de la Situación Problema 
-En esta época actual y todo lo que influye vivir en ciudad hace que se reduzca nuestro tiempo a darnos una pausa para comer. Lo que hace que nuestra consistencia y hábitos alimenticios se vuelvan extremadamente irregulares y optamos por la comida express (Comida rápida) o simplemente dejamos de lado ciertas horas para comer. Además reducimos nuestra opción de alimentación dejando de consumir frutas y verduras. 
-
+Con el pasar de los años, las personas han ido descuidando su alimentación y su peso, cada día mas personas deben asistir al medico por enfermedades adquiridas gracias a la poca regulación de la comida. Esto es consecuencia de los malos hábitos y el poco tiempo que manejan los usuarios y por esto, tiene su resultado por realizar una buena alimentación y un control balanceado del ejercicio. 
 ***
 ## Identificación de los Interesados
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-06-16%20at%201.33.27%20PM.jpeg?raw=true)
