@@ -1,4 +1,46 @@
 ### Historias de usuario y criterios de aceptación 
+1.	Como: usuario
+Quiero: Que el sistema me permita consultar información referente a los hábitos alimenticios.
+Para: mejorar hábitos alimenticios y mejor estado físico.
+          
+           *validar que el usuario exista 
+          *verificar que la contraseña tenga caracteres en minúsculas,           mayúsculas.
+          *implementación de caracteres alfanuméricos 
+
+2.	Cómo: Cliente.
+Quiero: Que no se revele mi información personal. 
+Para: Tener más seguridad y no sean expuestos a la hora de ingresar los datos.
+
+*Verificar que la información de los clientes no se revelen.
+*Mostrar error cuando estén ingresando datos falsos. 
+*Comprobar correctamente los datos de los clientes.
+*Tener protocolos de seguridad cuando ingreses de un dispositivo distinto a lo habitual
+
+
+3.	Cómo: programadores
+Quiero: Que los usuarios ingresen un usuario y una contraseña correcta.
+Para: La seguridad de su información.
+
+* verificar que cada usuario tenga una identificación irrepetible 
+*Obtener un código de verificación para detectar que no es un robot 
+*Crear un código de almacenamiento donde el usuario pueda guardar sus rutinas y sus dietas preferidas 
+*Saber que usuarios ingresan a la aplicación
+4.	Como: usuario
+Quiero: Que al registrarme sólo lo pueda hacer con caracteres alfabéticos
+Para: Evitar algunos errores al momento de guardar datos en la base y facilitar la implementación de este requerimiento
+
+*Tener una base de datos donde se guarden todos los registros
+*Notificar error cuando se intente ingresar caracteres alfanuméricos
+*Comprobar que al usuario se le facilite el ingreso al sistema con este requisito
+
+
+5.	Como: Programadores.
+Quiero: Brindarles una app sobre bienestar a nuestros usuarios.
+Para: Facilitar sus necesidades en el campo de la alimentación y el ejercicio, y así, mejorar su calidad de vida.
+
+*Mandar notificaciones al usuario para que sepa que hay algo nuevo en la aplicación.
+*Facilitar a las personas un manejo de vida saludable dependiendo de su estado físico y las fisiologías que padezcan.
+
 
 ***
 ### Mapa de historias de usuario 
