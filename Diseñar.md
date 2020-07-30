@@ -2,6 +2,7 @@
 
 ***
 ### Mapa de historias de usuario 
+[]!https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-28%20at%202.50.38%20PM.jpeg
 
 ***
 ### Prototipo de baja calidad o mediana fidelidad
