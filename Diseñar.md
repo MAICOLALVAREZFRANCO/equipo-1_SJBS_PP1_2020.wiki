@@ -42,7 +42,7 @@ Para: Facilitar sus necesidades en el campo de la alimentación y el ejercicio, 
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-28%20at%202.50.38%20PM.jpeg)
 ***
 ## Prototipo de baja calidad o mediana fidelidad
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-30%20at%204.02.00%20PM.jpeg)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-30%20at%204.02.00%20PM.jpeg) ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-30%20at%204.02.47%20PM.jpeg)
 
 ***
 ## Validaciones con al menos 5 usuarios
