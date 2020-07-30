@@ -12,7 +12,7 @@
 
 ***
 ### Cuadro de objetos aplicando metodología OOUX
-
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/imagen%20del%20cuadro%20ooux.PNG)
 ***
 ### Flujo de tareas por funciones
 
