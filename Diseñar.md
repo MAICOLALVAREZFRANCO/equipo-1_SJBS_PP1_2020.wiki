@@ -1,11 +1,10 @@
 ### Historias de usuario y criterios de aceptación 
-1.	Como: usuario
+1. Como: usuario
 Quiero: Que el sistema me permita consultar información referente a los hábitos alimenticios.
 Para: mejorar hábitos alimenticios y mejor estado físico.
-          
-           *validar que el usuario exista 
-          *verificar que la contraseña tenga caracteres en minúsculas,           mayúsculas.
-          *implementación de caracteres alfanuméricos 
+* validar que el usuario exista 
+* verificar que la contraseña tenga caracteres en minúsculas, mayúsculas.
+* implementación de caracteres alfanuméricos 
 
 2.	Cómo: Cliente.
 Quiero: Que no se revele mi información personal. 
