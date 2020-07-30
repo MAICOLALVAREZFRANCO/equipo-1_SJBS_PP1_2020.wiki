@@ -1,4 +1,4 @@
-### Historias de usuario y criterios de aceptación 
+## Historias de usuario y criterios de aceptación 
 1. Como: Usuario
 Quiero: Que el sistema me permita consultar información referente a los hábitos alimenticios.
 Para: Mejorar hábitos alimenticios y mejor estado físico.
@@ -38,19 +38,19 @@ Para: Facilitar sus necesidades en el campo de la alimentación y el ejercicio, 
 
 
 ***
-### Mapa de historias de usuario 
+## Mapa de historias de usuario 
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-07-28%20at%202.50.38%20PM.jpeg)
 ***
-### Prototipo de baja calidad o mediana fidelidad
+## Prototipo de baja calidad o mediana fidelidad
 
 ***
-### Validaciones con al menos 5 usuarios
+## Validaciones con al menos 5 usuarios
 
 ***
-### Cuadro de objetos aplicando metodología OOUX
+## Cuadro de objetos aplicando metodología OOUX
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/imagen%20del%20cuadro%20ooux.PNG)
 ***
-### Flujo de tareas por funciones
+## Flujo de tareas por funciones
 
 ***
-### Prototipo de alta fidelidad 
+## Prototipo de alta fidelidad 
