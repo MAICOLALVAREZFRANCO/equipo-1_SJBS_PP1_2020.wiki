@@ -7,7 +7,7 @@
 
 ***
 ## Validaciones con al menos 5 usuarios
-
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/validacion%20con%20almenos%205%20usuarios.PNG)
 ***
 ## Cuadro de objetos aplicando metodología OOUX
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/imagen%20del%20cuadro%20ooux.PNG)
