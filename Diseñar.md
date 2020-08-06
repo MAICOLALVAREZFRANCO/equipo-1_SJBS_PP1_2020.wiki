@@ -18,4 +18,6 @@
 ***
 ## Prototipo de alta fidelidad 
 https://marvelapp.com/prototype/12545904/screen/71458729
-##Historias de usuario y criterios de aceptacion 
+
+##Historias de usuario y criterios de aceptación 
+***
