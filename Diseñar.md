@@ -4,6 +4,7 @@
 ***
 ## Prototipo de baja calidad o mediana fidelidad
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Captura.PNG)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Captura%202.PNG)
 
 ***
 ## Validaciones con al menos 5 usuarios
