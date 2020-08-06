@@ -17,10 +17,11 @@
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/imagen%20del%20cuadro%20ooux.PNG)
 ***
 ## Flujo de tareas por funciones
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Captura%203.PNG)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Captura%204.PNG)
 
 ***
 ## Prototipo de alta fidelidad 
 https://marvelapp.com/prototype/12545904/screen/71458729
 
-## Historias de usuario y criterios de aceptación 
-***
+
