@@ -65,3 +65,7 @@ https://www.youtube.com/watch?v=-9bZPq_ahw8&feature=youtu.be
 https://gyfsg.csb.app/Pantalla
 
 
+## cuadro entidad relación
+ 
+
+
