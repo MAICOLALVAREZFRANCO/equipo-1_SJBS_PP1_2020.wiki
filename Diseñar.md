@@ -62,10 +62,4 @@ Para: Facilitar sus necesidades en el campo de la alimentación y el ejercicio, 
 ## Prototipo de alta fidelidad 
 https://www.youtube.com/watch?v=-9bZPq_ahw8&feature=youtu.be
 
-https://gyfsg.csb.app/Pantalla
-
-
-## cuadro entidad relación
- 
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-10-20%20at%201.11.37%20PM.jpeg)
 
