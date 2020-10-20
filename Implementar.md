@@ -4,7 +4,9 @@
 ## Implementación en el frontend (navegación)
 
 
-***
+***https://gyfsg.csb.app/Pantalla
+
+
 ## Diseño del modelo entidad relación
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/WhatsApp%20Image%202020-10-20%20at%201.11.38%20PM.jpeg)
 
