@@ -1,6 +1,4 @@
-# Primera versión del producto mínimo viable
 
-***
 ## Implementación en el Frontend (navegación)
 
 
