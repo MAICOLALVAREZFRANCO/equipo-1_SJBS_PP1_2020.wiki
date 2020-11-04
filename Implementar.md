@@ -2,7 +2,7 @@
 ## Implementación en el Frontend (navegación)
 
 
-***https://gyfsg.csb.app/Pantalla
+https://gyfsg.csb.app/Pantalla
 
 
 ## Diseño del modelo entidad relación
