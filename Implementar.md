@@ -13,3 +13,5 @@ https://gyfsg.csb.app/Pantalla
 ***
 ## Servicios del Backend
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/registro.PNG)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Recetas1.PNG)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Consejos1.PNG)
