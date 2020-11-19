@@ -3,8 +3,7 @@ https://gyfsg.csb.app/Pantalla
 
 
 ## Diseño del modelo entidad relación
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/entidad%20relacion%20(1).png)
-
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/entidad%20relacion%20(2).png)
 
 ***
 ## Diseño del modelo lógico de datos
