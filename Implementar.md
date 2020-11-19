@@ -8,7 +8,7 @@ https://gyfsg.csb.app/Pantalla
 
 ***
 ## Diseño del modelo lógico de datos
-![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/Diagrama%20en%20blanco.png)
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/municipio%20mapa%20(1).png)
 
 ***
 ## Servicios del Backend
