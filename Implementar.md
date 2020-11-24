@@ -2,7 +2,7 @@
 https://gyfsg.csb.app/Pantalla
 
 
-## contrucion del backend con mysql
+## Contrucción de la BD con Mysql
 
 
 ## Diseño del modelo entidad relación
