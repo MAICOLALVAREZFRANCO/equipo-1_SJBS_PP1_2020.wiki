@@ -2,8 +2,7 @@
 https://gyfsg.csb.app/Pantalla
 
 
-## contrucion de la base de datos con mysql
-
+## Contrucción de la BD con MySQL
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/phmyadmin.JPG)
 
 ## Diseño del modelo entidad relación
