@@ -3,7 +3,7 @@ https://gyfsg.csb.app/Pantalla
 
 
 ## Contrucción de la BD con Mysql
-
+![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/phmyadmin.JPG)
 
 ## Diseño del modelo entidad relación
 ![](https://github.com/MAICOLALVAREZFRANCO/equipo-1_SJBS_PP1_2020/blob/master/entidad%20relacion%20(2).png)
